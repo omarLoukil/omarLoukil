@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" alt="Omar Loukil — Computer Engineering Student, Software Engineering & Business Intelligence" src="https://capsule-render.vercel.app/api?type=waving&color=0:022c22,100:10b981&height=160&section=header&text=Omar%20Loukil&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=42&desc=Computer%20Engineering%20Student%20%7C%20Software%20Engineering%20%26%20Business%20Intelligence&descAlignY=65&descAlign=50" />
+<img width="100%" alt="Omar Loukil — Computer Engineering Student, Software Engineering & Business Intelligence" src="https://capsule-render.vercel.app/api?type=waving&color=0:022c22,100:10b981&height=160&section=header&text=Omar%20Loukil&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=42&desc=Computer%20Engineering%20Student%20%7C%20Software%20Engineering%20and%20Business%20Intelligence&descAlignY=65&descAlign=50" />
 
 </div>
 
