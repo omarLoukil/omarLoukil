@@ -22,6 +22,7 @@
 [![GitHub](https://img.shields.io/badge/GitHub-omarLoukil-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/omarLoukil)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-omar--loukil-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/omar-loukil)
 [![Email](https://img.shields.io/badge/Email-omar.loukil03%40gmail.com-10b981?style=flat-square&logo=gmail&logoColor=white)](mailto:omar.loukil03@gmail.com)
+[![Download my CV](https://img.shields.io/badge/Download%20my%20CV-PDF-065f46?style=flat-square&logo=readdotcv&logoColor=white)](assets/cv/Omar_Loukil_CV.pdf)
 
 </div>
 
@@ -29,7 +30,7 @@
 
 ## About Me
 
-I'm a second-year Computer Engineering student at the International Institute of Technology (IIT) in Sfax, Tunisia, specializing in Software Engineering and Business Intelligence (GLID).
+I'm a second-year Computer Engineering student at the International Institute of Technology (IIT) in Sfax, Tunisia, specializing in Software Engineering and Business Intelligence (GLID — Génie Logiciel et Informatique Décisionnelle).
 
 My interests include full-stack development, software architecture, microservices, enterprise applications, and data-driven decision-making.
 
@@ -38,7 +39,7 @@ Through academic projects and professional internships, I have gained hands-on e
 I am currently expanding my knowledge of Business Intelligence, Data Engineering, and Machine Learning while building practical and scalable software solutions.
 
 - 🏛️ Licence Informatique de Gestion — FSEG Sfax *(2021 – 2024)*
-- 🌍 Arabic (native) · French (intermediate) · English (good level)
+- 🌍 Arabic (native) · French (B1) · English (B2)
 
 ---
 
@@ -46,7 +47,7 @@ I am currently expanding my knowledge of Business Intelligence, Data Engineering
 
 | Period | Institution / Company | Role |
 |---|---|---|
-| 2026 – 2027 (2nd year) | **IIT Sfax** | Cycle Ingénieur — Génie Informatique, GLID |
+| 2025 – present (2nd year, 2026–2027) | **IIT Sfax** | Cycle Ingénieur — Génie Informatique, GLID |
 | Aug 2026 (1 month) | **21C' DIGITAL**, Sfax | Full-Stack Developer Intern — VAMOS platform rework |
 | Feb – May 2025 | **FranchiseLab**, Sfax | PFE Internship — ERP Developer (Odoo 15) |
 | 2021 – 2024 | **FSEG Sfax** | Licence — Informatique de Gestion |
